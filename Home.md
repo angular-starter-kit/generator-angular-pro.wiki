@@ -23,9 +23,3 @@ For more precise view of the incoming evolutions, take a look at the [milestones
 - Investigate css/next
 - Lint Sass/HTML
 - Add fullstack option using Loopback
-
-## Considered documentations
-- Micro-trainings
-  - API REST
-  - Promises 
-  - Components
