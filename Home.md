@@ -5,7 +5,7 @@
 This is a general roadmap that may be subject to evolutions, as we refine the needs and possible solutions.
 For more precise view of the incoming evolutions, take a look at the [milestones](https://github.com/angular-starter-kit/generator-angular-pro/milestones).
 
-#### v2.1
+#### v2.1 **[RELEASED]**
 - Support for TypeScript unit/e2e tests
 - Partial WebPack build with CommonJS support
 - Mobile improvements
