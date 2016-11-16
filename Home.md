@@ -6,20 +6,20 @@ This is a general roadmap that may be subject to evolutions, as we refine the ne
 For more precise view of the incoming evolutions, take a look at the [milestones](https://github.com/angular-starter-kit/generator-angular-pro/milestones).
 
 #### v2.1
-- Angular-material support
+- Support for TypeScript unit/e2e tests
+- Partial WebPack build with CommonJS support
 - Mobile improvements
+- Lint HTML
 
 #### v2.2
-- Support for TypeScript unit/e2e tests
+- Angular-material support?
 - Migration to components
-- Partial WebPack build with CommonJS support
 - Add custom icons management: icon-font compilation or svg icons
 
 #### vNext
-- Full WebPack build
-- Migrate from bower to npm
-- Add support for Angular 2
+- Full WebPack build?
+- Migrate from bower to npm?
+- ~~Add support for Angular 2~~ -> will be another generator
 - Add e2e coverage reporting
-- Investigate css/next
-- Lint Sass/HTML
+- Lint Sass
 - Add fullstack option using Loopback
